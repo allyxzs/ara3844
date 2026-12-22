@@ -1,0 +1,33 @@
+{
+ "n": 3844,
+ "name": "No-Mouse Guide",
+ "function": "interactive guide to keyboard & shortcuts good practices with examples and frequently asked questions",
+ "palette": "#22d3ee",
+ "layout": "dial",
+ "port": 38440,
+ "defaults": [
+  16.0,
+  43.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  688.0,
+  46.0,
+  0.62,
+  11.47
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 28 L44 16 L76 28 L106 16 V92 L76 104 L44 92 L14 104Z\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M44 16 V92 M76 28 V104\" stroke=\"#22d3ee\" stroke-width=\"5\" opacity=\".7\"/></svg>"
+}
