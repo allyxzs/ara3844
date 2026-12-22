@@ -1,0 +1,10 @@
+name: ara3844
+version: 0.1.0
+authors:
+  - allyxzs
+description: "No-Mouse Guide — interactive guide to keyboard & shortcuts good practices with examples and frequently asked questions (ARA 3844, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3844:
+    main: src/main.cr
